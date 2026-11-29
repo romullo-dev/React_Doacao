@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Ilustração da coelha Amora">
+  <title>Ilustração da coelha Amora</title>
+  <rect width="600" height="400" fill="#F3E3D8"/>
+  <circle cx="300" cy="225" r="160" fill="#F8F5EF" opacity="0.75"/>
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="80" cy="70" r="14"/><circle cx="62" cy="48" r="6"/><circle cx="80" cy="42" r="6"/><circle cx="98" cy="48" r="6"/>
+    <circle cx="520" cy="330" r="14"/><circle cx="502" cy="308" r="6"/><circle cx="520" cy="302" r="6"/><circle cx="538" cy="308" r="6"/>
+  </g>
+  <ellipse cx="300" cy="385" rx="110" ry="80" fill="#D8CABB"/>
+  <ellipse cx="262" cy="112" rx="27" ry="88" fill="#D8CABB" transform="rotate(-8 262 112)"/>
+  <ellipse cx="338" cy="112" rx="27" ry="88" fill="#D8CABB" transform="rotate(8 338 112)"/>
+  <ellipse cx="262" cy="118" rx="13" ry="66" fill="#EFC2C2" transform="rotate(-8 262 118)"/>
+  <ellipse cx="338" cy="118" rx="13" ry="66" fill="#EFC2C2" transform="rotate(8 338 118)"/>
+  <circle cx="300" cy="240" r="85" fill="#D8CABB"/>
+  <ellipse cx="300" cy="275" rx="42" ry="30" fill="#FFFFFF"/>
+  <circle cx="265" cy="225" r="11" fill="#26332D"/><circle cx="335" cy="225" r="11" fill="#26332D"/>
+  <circle cx="269" cy="221" r="3.5" fill="#FFFFFF"/><circle cx="339" cy="221" r="3.5" fill="#FFFFFF"/>
+  <ellipse cx="300" cy="262" rx="9" ry="7" fill="#E59A9A"/>
+  <path d="M300 269 v8 M300 277 q-8 8 -16 2 M300 277 q8 8 16 2" stroke="#26332D" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="245" cy="262" r="12" fill="#F0B9A6" opacity="0.6"/><circle cx="355" cy="262" r="12" fill="#F0B9A6" opacity="0.6"/>
+</svg>

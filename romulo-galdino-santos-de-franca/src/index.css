@@ -1,0 +1,25 @@
+/* =============================================================
+   index.css — Estilos globais do projeto
+   ============================================================= */
+
+/* Variáveis CSS com as cores da identidade visual AdotaPet.
+   Ficam no :root para poderem ser usadas em qualquer arquivo CSS. */
+:root {
+  --verde-floresta: #245b45; /* cor principal: títulos e barra superior */
+  --verde-suave: #ddece3;    /* fundos das seções de destaque */
+  --bege-claro: #f8f5ef;     /* fundo geral da página */
+  --terracota: #d88c60;      /* detalhe decorativo (linha da barra superior) */
+  --branco: #ffffff;
+  --cinza-escuro: #26332d;   /* cor do texto e fundo do rodapé */
+}
+
+/* Fundo bege e texto cinza-escuro em toda a página */
+body {
+  background-color: var(--bege-claro);
+  color: var(--cinza-escuro);
+}
+
+/* Rolagem suave ao clicar em links internos (ex.: logotipo → #inicio) */
+html {
+  scroll-behavior: smooth;
+}

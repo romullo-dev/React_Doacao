@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" role="img" aria-label="Ilustração do gato Chico">
+  <title>Ilustração do gato Chico</title>
+  <rect width="600" height="400" fill="#DDECE3"/>
+  <circle cx="300" cy="225" r="160" fill="#F8F5EF" opacity="0.75"/>
+  <g fill="#FFFFFF" opacity="0.55">
+    <circle cx="80" cy="70" r="14"/><circle cx="62" cy="48" r="6"/><circle cx="80" cy="42" r="6"/><circle cx="98" cy="48" r="6"/>
+    <circle cx="520" cy="330" r="14"/><circle cx="502" cy="308" r="6"/><circle cx="520" cy="302" r="6"/><circle cx="538" cy="308" r="6"/>
+  </g>
+  <ellipse cx="300" cy="385" rx="115" ry="80" fill="#E0A060"/>
+  <polygon points="215,175 228,82 288,135" fill="#E0A060"/>
+  <polygon points="385,175 372,82 312,135" fill="#E0A060"/>
+  <polygon points="228,160 236,105 272,138" fill="#F2C9A8"/>
+  <polygon points="372,160 364,105 328,138" fill="#F2C9A8"/>
+  <circle cx="300" cy="220" r="92" fill="#E0A060"/>
+  <path d="M300 130 v24 M278 134 l5 20 M322 134 l-5 20" stroke="#B8743A" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="265" cy="205" rx="16" ry="12" fill="#E8C547"/><ellipse cx="335" cy="205" rx="16" ry="12" fill="#E8C547"/>
+  <ellipse cx="265" cy="205" rx="5" ry="11" fill="#26332D"/><ellipse cx="335" cy="205" rx="5" ry="11" fill="#26332D"/>
+  <polygon points="290,238 310,238 300,250" fill="#E59A9A"/>
+  <path d="M300 250 q-10 12 -20 4 M300 250 q10 12 20 4" stroke="#26332D" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M255 245 h-55 M255 255 l-50 12 M345 245 h55 M345 255 l50 12" stroke="#26332D" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+</svg>
