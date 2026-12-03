@@ -1,13 +1,5 @@
-// =============================================================
-// animais.js — Dados dos animais do portal
-// ATENÇÃO: todos os animais abaixo são FICTÍCIOS e existem apenas para
-// demonstração acadêmica da disciplina Linguagem de Programação para Web I.
-// =============================================================
-
-// Array de objetos: cada objeto (entre chaves) representa um animal.
-// Campos: id (identificador único, usado como key), nome, especie, idade,
-// porte, localizacao, disponivel (true = disponível / false = adotado),
-// imagem (caminho dentro da pasta public) e descricao.
+// dados dos animais (todos inventados, só pro trabalho)
+// disponivel: true = pode adotar, false = já foi adotado
 const animais = [
   {
     id: 1,
@@ -83,5 +75,4 @@ const animais = [
   },
 ];
 
-// Exporta o array para ser importado no App.jsx
 export default animais;

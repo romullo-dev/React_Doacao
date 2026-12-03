@@ -1,50 +1,42 @@
-/* =============================================================
-   App.css — Pequenos ajustes visuais
-   O layout e o grid responsivo ficam por conta do Bootstrap;
-   aqui ficam apenas as cores da identidade visual e detalhes.
-   ============================================================= */
+/* ajustes de cor e detalhes, o layout fica com o bootstrap */
 
-/* Texto na cor verde-floresta (usado nos títulos) */
+/* cor dos títulos */
 .text-floresta {
   color: var(--verde-floresta);
 }
 
-/* Barra superior: fundo verde-floresta com uma linha terracota embaixo */
+/* barra do topo com a linha laranja embaixo */
 .barra-topo {
   background-color: var(--verde-floresta);
   border-bottom: 4px solid var(--terracota);
 }
 
-/* Fundo verde suave da seção de apresentação */
+/* fundo verdinho */
 .secao-apresentacao {
   background-color: var(--verde-suave);
 }
 
-/* Números grandes dos indicadores (total, disponíveis e adotados) */
+/* números dos contadores */
 .indicador-numero {
   font-size: 2rem;
   line-height: 1.2;
 }
 
-/* Todas as imagens dos cards com a mesma proporção (3:2).
-   object-fit: cover preenche o espaço sem distorcer a imagem. */
+/* deixa todas as imagens no mesmo tamanho sem distorcer */
 .imagem-animal {
   aspect-ratio: 3 / 2;
   object-fit: cover;
 }
 
-/* Card de animal adotado: imagem levemente acinzentada.
-   Essa classe só é aplicada pelo else do CardAnimal.jsx. */
+/* imagem meio cinza nos adotados */
 .card-adotado .imagem-animal {
   filter: grayscale(40%);
 }
 
-/* Fundo verde suave da seção de conscientização */
 .secao-conscientizacao {
   background-color: var(--verde-suave);
 }
 
-/* Rodapé: fundo cinza-escuro com texto verde suave (bom contraste) */
 .rodape {
   background-color: var(--cinza-escuro);
   color: var(--verde-suave);
